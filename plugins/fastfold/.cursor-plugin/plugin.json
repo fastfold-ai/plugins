@@ -1,0 +1,12 @@
+{
+  "name": "fastfold",
+  "displayName": "Fastfold",
+  "version": "0.1.0",
+  "description": "Run Fastfold biology models from Cursor: structure prediction, binder design, molecular dynamics, and ADMET.",
+  "author": { "name": "Fastfold", "email": "hello@fastfold.ai" },
+  "license": "Apache-2.0",
+  "keywords": ["biology", "protein", "structure", "admet", "mcp"],
+  "logo": "assets/logo.svg",
+  "homepage": "https://fastfold.ai/mcp",
+  "repository": "https://github.com/fastfold-ai/plugins"
+}

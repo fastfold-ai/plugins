@@ -1,0 +1,37 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "fastfold",
+  "version": "0.1.0",
+  "description": "Run Fastfold biology models from your agent: structure prediction, binder design, molecular dynamics, and ADMET.",
+  "author": {
+    "name": "Fastfold",
+    "email": "hello@fastfold.ai",
+    "url": "https://fastfold.ai"
+  },
+  "license": "Apache-2.0",
+  "keywords": ["biology", "protein", "structure", "admet", "mcp"],
+  "homepage": "https://fastfold.ai/mcp",
+  "repository": "https://github.com/fastfold-ai/plugins",
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/fastfold/SKILL.md",
+      "interface": {
+        "displayName": "Fastfold",
+        "shortDescription": "Run biology models and read the structures back.",
+        "longDescription": "Fold a sequence, design a binder, run molecular dynamics, or score ADMET. You approve once in the browser. The agent starts the run and brings back the scores, the files, and a link to the 3D view.",
+        "developerName": "Fastfold",
+        "category": "Science",
+        "websiteURL": "https://fastfold.ai",
+        "privacyPolicyURL": "https://fastfold.ai/privacy-policy",
+        "termsOfServiceURL": "https://fastfold.ai/terms-of-use",
+        "defaultPrompt": [
+          "Predict the structure of this protein sequence with Boltz-2.",
+          "Run ADMET on these SMILES and compare them."
+        ],
+        "brandColor": "#111111",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

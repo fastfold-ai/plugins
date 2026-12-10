@@ -1,0 +1,15 @@
+{
+  "name": "fastfold",
+  "owner": { "name": "Fastfold", "email": "hello@fastfold.ai" },
+  "metadata": {
+    "description": "Fastfold plugins for coding agents.",
+    "pluginRoot": "plugins"
+  },
+  "plugins": [
+    {
+      "name": "fastfold",
+      "source": "fastfold",
+      "description": "Run Fastfold biology models from your agent."
+    }
+  ]
+}

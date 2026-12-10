@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "fastfold": {
+      "type": "streamable-http",
+      "url": "https://mcp.fastfold.ai",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://mcp.fastfold.ai/authorize",
+            "tokenUrl": "https://mcp.fastfold.ai/token",
+            "registrationUrl": "https://mcp.fastfold.ai/register",
+            "resource": "https://mcp.fastfold.ai/",
+            "client": { "mode": "dcr" }
+          }
+        }
+      }
+    }
+  }
+}
