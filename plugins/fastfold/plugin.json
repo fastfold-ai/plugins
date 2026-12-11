@@ -17,11 +17,12 @@
       "onboardingSkill": "./skills/fastfold/SKILL.md",
       "interface": {
         "displayName": "Fastfold",
-        "shortDescription": "Run biology models and read the structures back.",
+        "shortDescription": "Run biology models in chat.",
         "longDescription": "Fold a sequence, design a binder, run molecular dynamics, or score ADMET. You approve once in the browser. The agent starts the run and brings back the scores, the files, and a link to the 3D view.",
         "developerName": "Fastfold",
         "category": "Science",
         "websiteURL": "https://fastfold.ai",
+        "supportURL": "https://fastfold.ai",
         "privacyPolicyURL": "https://fastfold.ai/privacy-policy",
         "termsOfServiceURL": "https://fastfold.ai/terms-of-use",
         "defaultPrompt": [

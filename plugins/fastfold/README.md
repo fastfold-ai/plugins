@@ -1,17 +1,9 @@
-# Fastfold plugin
+# Fastfold
 
-One plugin for Cursor, Claude, and ChatGPT or Codex. It teaches the agent how to run
-Fastfold models and connects the MCP server at `https://mcp.fastfold.ai`. The person
-approves once in the browser. Runs spend credits from the workspace they choose.
+Fold a sequence, design a binder, run molecular dynamics, or score ADMET from your agent.
 
-The same folder is valid for each host:
+You approve once in the browser. The agent starts the run on [Fastfold](https://fastfold.ai) and brings back the scores, the files, and a link to the 3D view. Runs spend credits from the workspace you choose.
 
-| Host | What it reads |
-| --- | --- |
-| Cursor | `.cursor-plugin/plugin.json`, `skills/`, `mcp.json` |
-| Claude | `.claude-plugin/plugin.json`, `skills/`, `.mcp.json` |
-| ChatGPT and Codex | `plugin.json`, `skills/`, `mcp.json` |
+Sign-in is OAuth. This package does not contain an API key. The server is `https://mcp.fastfold.ai`.
 
-Sign-in is OAuth with dynamic client registration. There is no API key in this package.
-
-Install and local testing are in the repository [PUBLISHING.md](../../PUBLISHING.md).
+The same folder works in Cursor, Claude, and ChatGPT or Codex. Install steps are in the repository [PUBLISHING.md](../../PUBLISHING.md).

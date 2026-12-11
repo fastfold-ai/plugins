@@ -3,6 +3,21 @@
 The plugin lives in `plugins/fastfold`. Nothing here has been submitted. Each directory
 asks for an account you control, and each review is started by hand after the local test.
 
+## Assets to upload
+
+`plugins/fastfold/assets/logo.png` is a 1024×1024 square of the mark. `logo.svg` is the
+same mark with a unitless square size, which is what the icon checks accept. Both are
+already referenced by the manifests. Do not add a screenshot to the zip.
+
+OpenAI only accepts screenshots when the MCP server returns a custom UI. This plugin
+does not, so a screenshot in `plugin.json` fails the upload. Claude's connector carousel
+is the same idea: 3 to 5 images, at least 1000 pixels wide, cropped to the app response.
+Skip those until a structure viewer ships inside the chat.
+
+The GitHub page uses the logo. Two pictures are worth adding there later, cropped so
+they do not show a personal sidebar or account name: the connector dialog with the
+Fastfold URL filled in, and one finished structure with its scores.
+
 ## Test on this machine first
 
 **Cursor.** The plugin is linked at `~/.cursor/plugins/local/fastfold`. Reload the window
